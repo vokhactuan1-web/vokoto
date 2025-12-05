@@ -1,0 +1,23 @@
+{
+  "google_sheet": {
+    "sheet_name": "",
+    "worksheet_name": "",
+    "sheet_id": "1r8s4W6_i_OxnkXF7UsJYMSf59B13cLzFltgme5_5gtY",
+    "gid": "0",
+    "credentials_file": "credentials.json",
+    "sheet_url": ""
+  },
+  "scraper": {
+    "page_load_timeout": 30,
+    "delay_between_requests": 3,
+    "headless": false,
+    "use_chrome_profile": false,
+    "chrome_user_data_dir": "",
+    "chrome_profile_directory": "Default"
+  },
+  "logging": {
+    "log_level": "INFO",
+    "log_file": "logs/spy_product.log"
+  }
+}
+

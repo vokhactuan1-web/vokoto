@@ -1,0 +1,245 @@
+# ===================================
+# TikTok Shop Scraper - .gitignore
+# ===================================
+
+# ============ QUAN TRỌNG ============
+# Google Credentials - KHÔNG BAO GIỜ COMMIT
+credentials.json
+*.json
+!config.json
+!src/config/selectors.json
+
+# ============ OUTPUT & CACHE ============
+# Thư mục output - dữ liệu scrape
+output/
+output/*
+**/output/
+
+# Cache files
+*.cache
+*_cache.json
+tiktok_cache.json
+
+# Backup files
+*_backup_*.json
+backup/
+
+# ============ LOGS ============
+# Log files
+logs/
+*.log
+*.log.*
+log/
+**/logs/
+
+# ============ PYTHON ============
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+*.venv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ============ IDE / EDITOR ============
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# ============ OS ============
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ============ BROWSER / SELENIUM ============
+# Chrome driver
+chromedriver
+geckodriver
+geckodriver.exe
+
+# Browser profiles (nếu copy vào project)
+chrome-data/
+firefox-data/
+browser-profile/
+
+# Selenium
+selenium-debug.log
+ghostdriver.log
+
+# ============ DATA FILES ============
+# CSV exports
+*.csv
+exports/*.csv
+
+# Excel files
+*.xlsx
+*.xls
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ============ CONFIG (OPTIONAL) ============
+# Nếu có thông tin nhạy cảm trong config
+# config.ini
+# settings.json
+
+# Config local (nếu có)
+config.local.ini
+settings.local.json
+.env
+.env.local
+.env.*.local
+
+# ============ TEMP FILES ============
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+.temp/
+.tmp/
+
+# ============ DOCUMENTATION ============
+# Sphinx documentation
+docs/_build/
+docs/.doctrees/
+
+# ============ OTHER ============
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Media files (nếu download ảnh)
+images/
+media/
+downloads/
+
+# Debug files
+debug/
+debug.log
+error.log
+debug_pages/
+
+# ============ KEEP THESE ============
+# Force include these files
+!.gitkeep
+!.gitignore
+!README.md
+!main.py
+!config.ini.example
+

@@ -1,0 +1,356 @@
+{
+  "tiktok": {
+    "link": {
+      "selectors": []
+    },
+    "id": {
+      "selectors": []
+    },
+    "category": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/ol",
+          "description": "TikTok breadcrumb"
+        }
+      ]
+    },
+    "name": {
+      "selectors": [
+        {
+          "type": "css",
+          "value": "span[data-fmp='true']",
+          "description": "TikTok name (data-fmp)"
+        },
+        {
+          "type": "css",
+          "value": "h1",
+          "description": "Fallback h1"
+        }
+      ]
+    },
+    "original_price": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[2]/div/div[1]/div[1]/span[3]",
+          "description": "TikTok original price"
+        }
+      ]
+    },
+    "discount": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[2]/div/div[1]/div[1]/span[1]",
+          "description": "TikTok discount"
+        }
+      ]
+    },
+    "price": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[2]/div/div[1]/div[1]/span[2]",
+          "description": "TikTok price"
+        }
+      ]
+    },
+    "sold": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[2]/div/div[1]/div[4]/div[2]/span",
+          "description": "TikTok sold"
+        }
+      ]
+    },
+    "rating": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[2]/div/div[1]/div[4]/div[1]/span[1]",
+          "description": "TikTok rating"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/div/div/div/div/div[2]/div/div[2]/div[2]/div/div[1]/div[4]/div[1]/span[1]",
+          "description": "TikTok rating 2"
+        }
+      ]
+    },
+    "description": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[1]/div[3]/div[2]/div[2]/div",
+          "description": "TikTok description container (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[1]/div[3]/div/div[2]/div/div[1]",
+          "description": "TikTok description container (variant 2)"
+        }
+      ]
+    },
+    "images": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[1]/div[1]/div[2]//img",
+          "description": "TikTok gallery images"
+        }
+      ]
+    },
+    "shop_info": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/div[1]/div/div/div/div[2]/div/div[2]/div[2]/div/div[3]/div[1]/div",
+          "description": "TikTok shop container"
+        },
+        {
+          "type": "css",
+          "value": "div[data-e2e='shop-card']",
+          "description": "TikTok shop card container (variant css)"
+        },
+        {
+          "type": "css",
+          "value": "div.shopCard--s_-SZ2kE",
+          "description": "TikTok shop card container (variant class)"
+        },
+        {
+          "type": "xpath",
+          "value": "//div[contains(@class,'shopCard') and .//span[contains(text(),'Followers') or contains(text(),'followers')]]",
+          "description": "TikTok shop info block containing followers text"
+        }
+      ]
+    },
+    "shop_name": {
+      "selectors": [
+        {
+          "type": "css",
+          "value": "span.shopName--mTOZGlPO",
+          "description": "TikTok shop name"
+        }
+      ]
+    },
+    "shop_rating": {
+      "selectors": []
+    },
+    "shop_products_count": {
+      "selectors": []
+    },
+    "shop_followers": {
+      "selectors": []
+    },
+    "shop_link": {
+      "selectors": []
+    }
+  },
+  "etsy": {
+    "link": {
+      "selectors": []
+    },
+    "id": {
+      "selectors": []
+    },
+    "category": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[1]/div/div/div/ul",
+          "description": "Etsy breadcrumb ul (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div/div/div/ul",
+          "description": "Etsy breadcrumb ul (variant 2)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[1]/div/div[1]/div[2]/div[2]/div[3]/ul",
+          "description": "Etsy breadcrumb ul (variant 3)"
+        }
+      ]
+    },
+    "name": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[2]/div/div[5]/h1",
+          "description": "Etsy product name h1"
+        },
+        {
+          "type": "css",
+          "value": "h1",
+          "description": "Fallback h1"
+        }
+      ]
+    },
+    "original_price": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[2]/div/div[2]/div/div/p[2]/span[2]",
+          "description": "Etsy original price (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[2]/div/div[2]/div/div/p[2]/span[2]",
+          "description": "Etsy original price (variant 2)"
+        }
+      ]
+    },
+    "discount": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[2]/div/div[3]/div[1]/p",
+          "description": "Etsy discount % (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[2]/div/div[2]/div[1]/div/p[2]/span[2]",
+          "description": "Etsy discount % (variant 1 alternative)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[2]/div/div[3]/div[1]/p",
+          "description": "Etsy discount % (variant 2)"
+        }
+      ]
+    },
+    "price": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[2]/div/div[2]/div/div/p[1]",
+          "description": "Etsy price (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[2]/div/div[2]/div/div/p[1]",
+          "description": "Etsy price (variant 2)"
+        }
+      ]
+    },
+    "sold": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[2]/div/div[1]/div/p",
+          "description": "Etsy sold/cart info (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[2]/div/div[1]/div/p",
+          "description": "Etsy sold/cart info (variant 2)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[2]/div/div[1]/p",
+          "description": "Etsy sold/cart info (variant 3)"
+        }
+      ]
+    },
+    "rating": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[4]/div/div/div[2]/div[1]/div[1]/div/div/div[1]/div/p/span[1]",
+          "description": "Etsy rating (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[6]/div/div/div[2]/div[1]/div[1]/div/div/div[1]/div/p/span[1]",
+          "description": "Etsy rating (variant 2)"
+        }
+      ]
+    },
+    "description": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[3]/div/div[1]/div/div/div/div/div[3]/div[1]/p",
+          "description": "Etsy description (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[3]/div/div[1]/div/div/div/div/div[3]/div[1]/p",
+          "description": "Etsy description (variant 2)"
+        }
+      ]
+    },
+    "images": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[1]/div/div[1]/div/div[2]/div[3]/ul//img",
+          "description": "Etsy images ul (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[1]/div/div[1]/div/div[2]/div[3]/ul//img",
+          "description": "Etsy images ul (variant 2)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[1]/div/div[1]/div[2]/div[2]/div[3]/ul//img",
+          "description": "Etsy images ul (variant 3)"
+        }
+      ]
+    },
+    "shop_name": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[4]/div/div/div[4]/div[1]/div/div[1]/div[1]/div/a/p",
+          "description": "Etsy shop name (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[4]/div/div/div[4]/div[1]/div/div[1]/div[2]/div/a/p",
+          "description": "Etsy shop name (variant 2)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[6]/div/div/div[4]/div[1]/div/div[1]/div[2]/div/a/p",
+          "description": "Etsy shop name (variant 3)"
+        }
+      ]
+    },
+    "shop_info": {
+      "selectors": [
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[4]/div/div/div[4]/div[1]/div/div[1]/div[3]",
+          "description": "Etsy shop info container (variant 1)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[2]/div[1]/div/div/div/div[4]/div/div/div[4]/div[1]/div/div[1]/div[4]",
+          "description": "Etsy shop info container (variant 2)"
+        },
+        {
+          "type": "xpath",
+          "value": "/html/body/main/div[3]/div[1]/div/div/div/div[6]/div/div/div[4]/div[1]/div/div[1]/div[4]",
+          "description": "Etsy shop info container (variant 3)"
+        }
+      ]
+    },
+    "shop_rating": {
+      "selectors": []
+    },
+    "shop_products_count": {
+      "selectors": []
+    },
+    "shop_followers": {
+      "selectors": []
+    },
+    "shop_link": {
+      "selectors": []
+    }
+  }
+}
+
